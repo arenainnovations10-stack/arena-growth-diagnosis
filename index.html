@@ -15,7 +15,17 @@
 </section>
 
 <section class="screen form-screen" id="flow">
-  <div class="topbar"><span id="stepNum">01</span><i></i><b id="stepLabel">BUSINESS SNAPSHOT</b></div>
+  <div class="progress-sticky" id="progressSticky">
+    <div class="progress-top">
+      <b id="stepLabel">BUSINESS SNAPSHOT</b>
+      <span id="stepCount">Step 1 of 6</span>
+    </div>
+    <div class="progress-track"><i id="progressBar"></i></div>
+    <div class="progress-meta">
+      <span id="phaseText">Building your business baseline…</span>
+      <span class="progress-stats"><em id="pctText">0% Complete</em> · <span id="timeText">~2 minutes remaining</span></span>
+    </div>
+  </div>
   <form id="diagnosisForm" class="glass-card" name="arena-business-diagnosis" method="POST" data-netlify="true" netlify data-netlify-honeypot="bot-field">
     <input type="hidden" name="form-name" value="arena-business-diagnosis" />
     <p class="hidden-field"><label>Don't fill this out: <input name="bot-field" /></label></p>
@@ -60,21 +70,33 @@
 </section>
 
 <section class="screen loading" id="loading">
-  <div class="load-inner"><img src="assets/logo.jpg" alt="Arena Innovations" /><h1>Reviewing your business</h1><p>Detecting pressure points worth investigating.</p><ul><li>✓ Analysing demand sources</li><li>✓ Reviewing enquiry handling</li><li>✓ Detecting conversion leaks</li><li>✓ Building first-move strategy</li></ul><div class="loadbar"><i></i></div></div>
+  <div class="load-inner">
+    <img src="logo.jpg" class="load-logo" alt="Arena Innovations" />
+    <h1 id="loadRotate">Reviewing lead flow</h1>
+    <p>Detecting pressure points worth investigating.</p>
+    <div class="loadbar"><i></i></div>
+  </div>
 </section>
 
 <section class="screen result" id="result">
   <div class="result-wrap">
-    <div class="complete"><span>✓</span><i></i><b>ANALYSIS COMPLETE</b></div>
+    <div class="complete"><img src="logo.jpg" class="result-logo" alt="Arena Innovations" /><span>✓</span><i></i><b>ANALYSIS COMPLETE</b></div>
     <div class="score-hero"><div><h1>Here’s your <em>Growth Score</em></h1><p>We’ve analysed the business across 7 key growth areas and identified what may be holding it back.</p></div><div class="ring"><strong id="scoreNum">54</strong><small>/100</small></div></div>
     <div class="score-card">
       <h3>Your Score Breakdown</h3>
       <div id="metrics"></div>
     </div>
+    <div class="insights" id="insights"></div>
     <div class="meaning"><div class="bulb">◌</div><div><h3>What this means</h3><p id="meaningText">Your business has potential, but a few key bottlenecks are slowing growth. The strategy session will identify the highest-impact opportunities and build a clear plan.</p></div></div>
+    <div class="gameplan">
+      <h2>Let’s build a game plan</h2>
+      <p>You don’t need to fix everything at once. We’ll walk through the biggest bottlenecks, show where work may be leaking, and map the highest-impact next move.</p>
+    </div>
     <div class="book-card"><div><h2>Schedule your free strategy session</h2><p>Your diagnosis has been sent to Arena Innovations. Choose a time so we can review the pressure points and map the next move.</p></div><a id="bookingLink" href="https://calendar.app.google/7RqCZp1X4w5JTaJ4A" target="_blank" rel="noopener">Book My Session →</a></div>
     <div class="sent">✓ Your diagnosis has been sent to Arena Innovations.</div>
+    <a class="alt-link" href="https://arena-services.lovable.app" target="_blank" rel="noopener">Already know what you need? Build your ArenaOS system</a>
   </div>
+  <div class="sticky-cta"><a id="ctaLink" href="https://calendar.app.google/7RqCZp1X4w5JTaJ4A" target="_blank" rel="noopener">Build My Growth Plan →</a></div>
 </section>
 </main>
 <script src="app.js"></script>
