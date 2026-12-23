@@ -1,0 +1,36 @@
+# Arena Business Diagnosis
+
+> Free 2-minute Growth Score scan from Arena Innovations for Australian trade and service businesses.
+
+Canonical app: https://arena-growth-diagnosis.vercel.app/
+Publisher: Arena Innovations
+Publisher website: https://arenaos.com.au/
+Location: Perth, Western Australia
+Language: English (Australia)
+Offer: Free (AUD $0)
+
+## What it is
+
+Arena Business Diagnosis is a short interactive scan. A business owner answers questions about their trade or service, service area, typical job value, current lead sources, enquiry handling, quote follow-up and growth goals. The scan takes about 2 minutes and returns a Growth Score out of 100 across 7 growth areas, with a recommended first move.
+
+The 7 score areas are:
+
+- Visibility in local area
+- Enquiry handling
+- Pricing confidence
+- Consistent workflow
+- Missed opportunities
+- Customer experience
+- Follow-up and missed jobs
+
+After the score, the owner can book a free strategy session with Arena Innovations.
+
+## Who Arena Innovations serves
+
+Arena Innovations is based in Perth, Western Australia. It builds operating systems for Australian trade and service businesses, including trades, landscaping, cleaning and related home services.
+
+## Canonical links
+
+- [Arena Business Diagnosis](https://arena-growth-diagnosis.vercel.app/)
+- [Arena Innovations](https://arenaos.com.au/)
+- [Sitemap](https://arena-growth-diagnosis.vercel.app/sitemap.xml)
