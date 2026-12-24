@@ -29,6 +29,16 @@ After the score, the owner can book a free strategy session with Arena Innovatio
 
 Arena Innovations is based in Perth, Western Australia. It builds operating systems for Australian trade and service businesses, including trades, landscaping, cleaning and related home services.
 
+## Perth trade guides
+
+These pages explain common inbound lead leaks for Perth and WA trade businesses, then point owners to the free 2-minute Growth Score.
+
+- [Perth Plumbers](https://arena-growth-diagnosis.vercel.app/perth-plumbers): Missed calls on the tools, after-hours burst-pipe enquiries, and quote follow-up for Perth plumbing businesses.
+- [Perth Electricians](https://arena-growth-diagnosis.vercel.app/perth-electricians): Missed switchboard and solar enquiries, slow quote replies, and local visibility for Perth electrical businesses.
+- [Perth Builders and Renovators](https://arena-growth-diagnosis.vercel.app/perth-builders): Long quote cycles, site-visit follow-up, and renovation leads going cold for Perth builders.
+- [Perth Landscapers](https://arena-growth-diagnosis.vercel.app/perth-landscapers): On-site missed calls, seasonal quote follow-up, and suburb visibility for Perth landscaping businesses.
+- [Perth HVAC and Air Conditioning](https://arena-growth-diagnosis.vercel.app/perth-aircon): Summer breakdown calls, install follow-up, and local search visibility for Perth air conditioning businesses.
+
 ## Canonical links
 
 - [Arena Business Diagnosis](https://arena-growth-diagnosis.vercel.app/)

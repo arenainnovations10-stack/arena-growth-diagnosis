@@ -56,3 +56,45 @@
 .sticky-cta{position:fixed;bottom:0;left:0;right:0;z-index:40;padding:14px 16px calc(14px + env(safe-area-inset-bottom));background:linear-gradient(180deg,rgba(2,6,11,.4),rgba(2,6,11,.96) 40%);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
 .sticky-cta a{display:block;max-width:560px;margin:auto;text-align:center;text-decoration:none;font-weight:900;font-size:18px;border-radius:16px;padding:18px 26px;color:#07101a;background:linear-gradient(135deg,#eef8ff,#7d93a7);box-shadow:0 12px 40px rgba(60,140,255,.3)}
 .sticky-cta a:active{transform:translateY(1px)}
+
+/* ===== Perth trade guides ===== */
+.trade-guides{display:none;padding:28px 18px 40px;border-top:1px solid var(--line);background:#02060b}
+body:has(#flow.active) .trade-guides,body:has(#result.active) .trade-guides{display:block}
+body:has(#result.active) .trade-guides{padding-bottom:120px}
+.trade-guides p{margin:0 0 14px;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#9dccff}
+.trade-guides nav{display:flex;flex-wrap:wrap;gap:10px}
+.trade-guides a{color:#d7e6f5;text-decoration:none;border:1px solid rgba(150,190,235,.2);border-radius:999px;padding:10px 14px;font-size:14px;background:rgba(255,255,255,.04)}
+.trade-guides a:hover,.trade-guides a:focus{border-color:#70b6ff;color:#fff}
+
+/* ===== Trade landing pages ===== */
+body.trade-page{overflow-x:hidden;background:radial-gradient(circle at 80% 0%,rgba(20,68,108,.35),transparent 36%),#01050a}
+.trade-wrap{width:min(980px,100%);margin:0 auto;padding:28px 18px 72px}
+.trade-top{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:28px}
+.trade-brand{display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none;font-weight:700}
+.trade-brand img{width:42px;height:42px;border-radius:12px;object-fit:cover}
+.trade-top a.back-home{color:#9dccff;text-decoration:none;font-size:14px}
+.trade-hero{margin-bottom:28px}
+.trade-kicker{margin:0 0 12px;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:#9dccff}
+.trade-hero h1{font-family:Georgia,serif;font-weight:400;font-size:52px;line-height:.98;margin:0 0 16px;letter-spacing:-.03em}
+.trade-hero h1 em{display:block;font-style:normal;color:#579dff}
+.trade-hero p{margin:0 0 22px;color:var(--soft);font-size:20px;line-height:1.5;max-width:720px}
+.trade-cta{display:inline-block;text-decoration:none;font-weight:900;border-radius:16px;padding:18px 26px;color:#07101a;background:linear-gradient(135deg,#eef8ff,#7d93a7);box-shadow:0 12px 40px rgba(60,140,255,.25)}
+.trade-section{margin:28px 0}
+.trade-section h2{font-family:Georgia,serif;font-weight:400;font-size:32px;margin:0 0 14px}
+.trade-section > p{color:var(--soft);font-size:18px;line-height:1.55;margin:0 0 16px}
+.leak-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.leak-card,.faq-card,.trade-note{background:rgba(10,18,28,.82);border:1px solid rgba(120,175,230,.18);border-radius:20px;padding:22px;box-shadow:inset 0 1px rgba(255,255,255,.04)}
+.leak-card h3{margin:0 0 10px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#72b7ff}
+.leak-card p,.trade-note p,.faq-card p{margin:0;color:var(--soft);font-size:16px;line-height:1.55}
+.faq-list{display:grid;gap:12px}
+.faq-card h3{margin:0 0 10px;font-size:18px;color:#fff}
+.sibling-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.sibling-links a{color:#d7e6f5;text-decoration:none;border:1px solid rgba(150,190,235,.2);border-radius:999px;padding:10px 14px;font-size:14px;background:rgba(255,255,255,.04)}
+.trade-foot{margin-top:36px;padding-top:22px;border-top:1px solid var(--line);color:#8fa6bd;font-size:14px}
+.trade-foot a{color:#9dccff}
+@media(max-width:720px){
+  .trade-hero h1{font-size:38px}
+  .trade-hero p,.trade-section > p{font-size:17px}
+  .leak-grid{grid-template-columns:1fr}
+  .trade-top{align-items:flex-start;flex-direction:column}
+}
